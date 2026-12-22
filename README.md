@@ -1,3 +1,3 @@
-# Hilltop Bakery
+# Weekend Bakes
 
-Fresh bread and pastries, baked every morning.
+The recipes we make on Saturdays.
